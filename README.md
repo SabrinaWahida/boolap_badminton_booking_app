@@ -72,9 +72,13 @@ flutter run
 ## 👩‍💻 Our Team
 
 **Sabrina Wahida Ramadhani**
+---
 **Putry Maharani**
+---
 **Diah Rohmawati**
+---
 **Marsha Safa Nabilla**
+---
 **Vallent Evelyne Yap**
 ---
 
